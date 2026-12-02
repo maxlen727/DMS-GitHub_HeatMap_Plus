@@ -5,6 +5,7 @@ import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
 import qs.Services
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -96,7 +97,7 @@ PluginSettings {
                 Row {
                     width: parent.width
                     spacing: Theme.spacingM
-                    DankIcon { id: cardIcon; name: iconName; size: 22; anchors.verticalCenter: parent.verticalCenter; opacity: 0.8 }
+                    DIcon { id: cardIcon; name: iconName; size: 22; anchors.verticalCenter: parent.verticalCenter; opacity: 0.8 }
                     Column {
                         width: Math.max(0, parent.width - cardIcon.width - Theme.spacingM)
                         spacing: Theme.spacingXXS
@@ -161,7 +162,7 @@ PluginSettings {
 
         Component {
             id: accountControlComponent
-            DankTextField {
+            DTextField {
                 width: parent ? parent.width : 0
                 placeholderText: "e.g. josh-overton"
                 text: root.currentUsername
@@ -187,7 +188,7 @@ PluginSettings {
                 anchors.margins: Theme.spacingM
                 spacing: Theme.spacingM
 
-                DankIcon {
+                DIcon {
                     name: "badge"
                     size: 22
                     opacity: 0.8
@@ -213,7 +214,7 @@ PluginSettings {
                     }
                 }
 
-                DankToggle {
+                DToggle {
                     id: displayNameToggle
                     Layout.alignment: Qt.AlignVCenter
                     checked: false
@@ -239,7 +240,7 @@ PluginSettings {
 
         Component {
             id: perfControlComponent
-            DankTextField {
+            DTextField {
                 width: parent ? parent.width : 0
                 placeholderText: "300 (5 minutes)"
                 text: root.currentInterval
@@ -266,7 +267,7 @@ PluginSettings {
                 anchors.margins: Theme.spacingM
                 spacing: Theme.spacingM
 
-                DankIcon { 
+                DIcon { 
                     name: "notifications"
                     size: 22
                     opacity: 0.8
@@ -292,7 +293,7 @@ PluginSettings {
                     }
                 }
 
-                DankToggle {
+                DToggle {
                     id: notifyToggle
                     Layout.alignment: Qt.AlignVCenter
                     checked: true
@@ -319,7 +320,7 @@ PluginSettings {
                 anchors.margins: Theme.spacingM
                 spacing: Theme.spacingM
 
-                DankIcon {
+                DIcon {
                     name: "palette"
                     size: 22
                     opacity: 0.8
@@ -345,7 +346,7 @@ PluginSettings {
                     }
                 }
 
-                DankToggle {
+                DToggle {
                     id: themeColorToggle
                     Layout.alignment: Qt.AlignVCenter
                     checked: false
@@ -392,7 +393,7 @@ PluginSettings {
                     width: parent.width
                     spacing: Theme.spacingM
 
-                    DankIcon {
+                    DIcon {
                         name: "view_column"
                         size: 22
                         opacity: 0.8
@@ -418,7 +419,7 @@ PluginSettings {
                         }
                     }
 
-                    DankToggle {
+                    DToggle {
                         id: singleDayToggle
                         Layout.alignment: Qt.AlignVCenter
                         checked: false
@@ -448,7 +449,7 @@ PluginSettings {
                         }
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: sizeSlider
                         width: parent.width
                         minimum: 6
@@ -481,7 +482,7 @@ PluginSettings {
                         }
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: spacingSlider
                         width: parent.width
                         minimum: 0
@@ -532,7 +533,7 @@ PluginSettings {
                     width: parent.width
                     spacing: Theme.spacingM
 
-                    DankIcon {
+                    DIcon {
                         name: "opacity"
                         size: 22
                         opacity: 0.8
@@ -566,7 +567,7 @@ PluginSettings {
                     }
                 }
 
-                DankSlider {
+                DSlider {
                     id: desktopOpacitySlider
                     width: parent.width
                     minimum: 0
@@ -623,7 +624,7 @@ PluginSettings {
                         }
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: desktopSquareSizeSlider
                         width: parent.width
                         minimum: 6
@@ -655,7 +656,7 @@ PluginSettings {
                         }
                     }
 
-                    DankSlider {
+                    DSlider {
                         id: desktopSquareSpacingSlider
                         width: parent.width
                         minimum: 0
@@ -739,7 +740,7 @@ PluginSettings {
                 anchors.centerIn: parent
                 spacing: Theme.spacingS
                 
-                DankIcon {
+                DIcon {
                     id: saveIcon
                     name: "published_with_changes"
                     size: 20
@@ -765,7 +766,7 @@ PluginSettings {
                 }
             }
 
-            DankRipple {
+            DRipple {
                 id: saveRipple
                 rippleColor: Theme.surfaceText
                 cornerRadius: Theme.cornerRadius

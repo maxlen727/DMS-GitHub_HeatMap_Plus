@@ -7,6 +7,7 @@ import qs.Widgets
 import qs.Modules.Plugins
 import QtQuick.Layouts
 import QtQuick.Controls
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -442,7 +443,7 @@ PluginComponent {
     }
 
     function showTooltip(text, mouseArea) {
-        // DankTooltipV2 handles all coordinate mapping internally by passing the item
+        // DTooltipV2 handles all coordinate mapping internally by passing the item
         tooltip.show(text, mouseArea);
     }
 
@@ -976,7 +977,7 @@ exit 0
                             Behavior on scale { NumberAnimation { duration: 150; easing.type: Easing.OutBack } }
                         }
 
-                        DankRipple {
+                        DRipple {
                             id: profileRipple
                             rippleColor: Theme.surfaceText
                             cornerRadius: 21
@@ -1048,7 +1049,7 @@ exit 0
                             Behavior on border.color { ColorAnimation { duration: 150 } }
                         }
 
-                        DankIcon {
+                        DIcon {
                             id: refreshIcon
                             name: root.isLoading ? "cached" : root.iconRefresh
                             size: 20
@@ -1076,7 +1077,7 @@ exit 0
                             }
                         }
 
-                        DankRipple {
+                        DRipple {
                             id: refreshRipple
                             rippleColor: Theme.surfaceText
                             cornerRadius: Theme.cornerRadius
@@ -1263,7 +1264,7 @@ exit 0
 
                             Row {
                                 spacing: Theme.spacingS
-                                DankIcon {
+                                DIcon {
                                     name: root.iconBar
                                     size: 16
                                     color: Theme.primary
@@ -1294,7 +1295,7 @@ exit 0
     }
 
     // Single global tooltip instance for the plugin
-    DankTooltipV2 {
+    DTooltipV2 {
         id: tooltip
     }
 }
